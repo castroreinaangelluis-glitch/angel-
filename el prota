@@ -1,0 +1,219 @@
+export default function ACServiciosAmbientales() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-white to-green-50 text-gray-800">
+      {/* HERO */}
+      <section className="relative overflow-hidden bg-gradient-to-r from-green-900 via-green-700 to-yellow-500 text-white py-20 px-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-6">
+              AC Servicios Ambientales S.A.S
+            </h1>
+            <p className="text-xl md:text-2xl text-green-100 mb-8">
+              Conectamos energía con naturaleza.
+            </p>
+            <p className="text-lg leading-relaxed mb-8">
+              Empresa colombiana especializada en planificación ambiental,
+              análisis SIG, conectividad ecológica y optimización de trazados
+              eléctricos para proyectos de infraestructura energética sostenible.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <button className="bg-white text-green-900 px-6 py-3 rounded-2xl font-semibold shadow-xl hover:scale-105 transition">
+                Solicitar asesoría
+              </button>
+              <button className="border border-white px-6 py-3 rounded-2xl font-semibold hover:bg-white hover:text-green-900 transition">
+                Ver proyectos
+              </button>
+            </div>
+          </div>
+
+          <div className="flex justify-center">
+            <img
+              src="/mnt/data/ChatGPT Image 18 may 2026, 13_12_05.png"
+              alt="Logo empresa"
+              className="w-[500px] rounded-3xl shadow-2xl bg-white p-6"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ABOUT */}
+      <section className="py-20 px-6">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-green-900 mb-6">
+            ¿Quiénes Somos?
+          </h2>
+          <p className="text-lg leading-relaxed max-w-4xl mx-auto text-gray-700">
+            AC Servicios Ambientales S.A.S es una empresa ubicada en Cali,
+            Colombia, enfocada en el desarrollo de soluciones ambientales para
+            proyectos de infraestructura eléctrica. Integramos herramientas SIG,
+            drones, análisis multicriterio, modelación de corredores biológicos y
+            ecología del paisaje para reducir la fragmentación ecológica y
+            fortalecer la sostenibilidad territorial.
+          </p>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section className="py-20 px-6 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-green-900 mb-4">
+              Nuestros Servicios
+            </h2>
+            <p className="text-lg text-gray-600">
+              Soluciones ambientales avanzadas para el sector energético.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Análisis SIG y Drones',
+                desc: 'Procesamiento geoespacial, modelación territorial y monitoreo con drones de alta resolución.',
+                icon: '🛰️',
+              },
+              {
+                title: 'Conectividad Ecológica',
+                desc: 'Diseño y modelación de corredores biológicos para conservación de fauna y flora.',
+                icon: '🌿',
+              },
+              {
+                title: 'Optimización de Trazados Eléctricos',
+                desc: 'Evaluación multicriterio para minimizar impactos ambientales.',
+                icon: '⚡',
+              },
+              {
+                title: 'Monitoreo Ambiental',
+                desc: 'Seguimiento ambiental continuo mediante sensores y cámaras trampa.',
+                icon: '📡',
+              },
+              {
+                title: 'Ecología del Paisaje',
+                desc: 'Análisis de fragmentación y métricas ecológicas del territorio.',
+                icon: '🌎',
+              },
+              {
+                title: 'Licenciamiento Ambiental',
+                desc: 'Apoyo técnico para cumplimiento ambiental y sostenibilidad empresarial.',
+                icon: '📄',
+              },
+            ].map((service, index) => (
+              <div
+                key={index}
+                className="bg-gradient-to-b from-green-50 to-white rounded-3xl shadow-xl p-8 hover:-translate-y-2 transition"
+              >
+                <div className="text-5xl mb-4">{service.icon}</div>
+                <h3 className="text-2xl font-bold text-green-900 mb-4">
+                  {service.title}
+                </h3>
+                <p className="text-gray-600 leading-relaxed">{service.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS */}
+      <section className="py-20 px-6 bg-green-950 text-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold mb-4">Proyectos Destacados</h2>
+            <p className="text-lg text-green-100">
+              Ejemplos de planificación y trazados eléctricos sostenibles en Colombia.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Corredor Energético Valle del Cauca',
+                location: 'Cali - Jamundí',
+                desc: 'Optimización del trazado eléctrico evitando zonas de alta sensibilidad ecosistémica.',
+              },
+              {
+                title: 'Conectividad Ecológica en La Guajira',
+                location: 'La Guajira',
+                desc: 'Modelación de corredores biológicos asociados a proyectos de energía renovable.',
+              },
+              {
+                title: 'Monitoreo Ambiental Amazónico',
+                location: 'Meta - Caquetá',
+                desc: 'Uso de drones y SIG para seguimiento de fragmentación ecológica.',
+              },
+            ].map((project, index) => (
+              <div
+                key={index}
+                className="bg-white/10 backdrop-blur rounded-3xl p-8 border border-white/20"
+              >
+                <div className="h-52 rounded-2xl bg-gradient-to-r from-green-700 to-yellow-500 mb-6 flex items-center justify-center text-6xl">
+                  🌿⚡
+                </div>
+                <h3 className="text-2xl font-bold mb-2">{project.title}</h3>
+                <p className="text-yellow-300 mb-4">{project.location}</p>
+                <p className="text-green-100">{project.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* TECHNOLOGY */}
+      <section className="py-20 px-6 bg-white">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 className="text-4xl font-bold text-green-900 mb-6">
+              Tecnología y Herramientas
+            </h2>
+            <ul className="space-y-4 text-lg text-gray-700">
+              <li>✅ Sistemas de Información Geográfica (SIG)</li>
+              <li>✅ Fotogrametría y drones ambientales</li>
+              <li>✅ Sensores de monitoreo ecológico</li>
+              <li>✅ Modelación de corredores biológicos</li>
+              <li>✅ Ecología del paisaje</li>
+              <li>✅ Análisis multicriterio territorial</li>
+            </ul>
+          </div>
+
+          <div className="bg-gradient-to-br from-green-100 to-yellow-100 rounded-3xl p-10 shadow-2xl">
+            <div className="h-80 rounded-2xl bg-gradient-to-r from-green-700 to-yellow-500 flex items-center justify-center text-8xl">
+              🛰️🌎
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT */}
+      <section className="py-20 px-6 bg-gradient-to-r from-green-900 to-green-700 text-white">
+        <div className="max-w-5xl mx-auto text-center">
+          <h2 className="text-4xl font-bold mb-8">Contáctanos</h2>
+          <div className="grid md:grid-cols-2 gap-8 text-lg">
+            <div className="bg-white/10 rounded-3xl p-8 backdrop-blur">
+              <h3 className="text-2xl font-semibold mb-4">Información</h3>
+              <p className="mb-2">📍 Cali, Colombia</p>
+              <p className="mb-2">Universidad del Valle - Sede Meléndez</p>
+              <p className="mb-2">📞 +57 314 628 1517</p>
+              <p>✉️ angel.castro@correounivalle.edu.co</p>
+            </div>
+
+            <div className="bg-white/10 rounded-3xl p-8 backdrop-blur">
+              <h3 className="text-2xl font-semibold mb-4">Redes Sociales</h3>
+              <div className="space-y-3">
+                <p>🌐 www.acserviciosambientales.com</p>
+                <p>📘 Facebook: AC Servicios Ambientales</p>
+                <p>📸 Instagram: @acambiental</p>
+                <p>💼 LinkedIn: AC Servicios Ambientales S.A.S</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-black text-white py-8 text-center">
+        <p className="text-gray-400">
+          © 2026 AC Servicios Ambientales S.A.S - Todos los derechos reservados.
+        </p>
+      </footer>
+    </div>
+  )
+}
